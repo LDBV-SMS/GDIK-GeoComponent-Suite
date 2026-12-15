@@ -12,6 +12,10 @@ The following packages have been updated:
 - jest: 28.1.1 -> 30.5.2
 - babel-jest: 28.1.1 -> 30.5.2
 - multiple dependencies
+- docker-compose.example.yml
+### Changed
+- CHANGELOG.md
+- node modules updated
 ### Deprecated
 ### Removed
 ### Fixed
