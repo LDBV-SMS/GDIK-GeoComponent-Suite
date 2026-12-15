@@ -9,6 +9,13 @@ The [Semantic Versioning](https://semver.org/spec/v2.0.0.html) is used.
 - docker-compose.example.yml
 ### Changed
 The following packages have been updated:
+- i18next: 23.2.11 -> 27.2.13
+- jest: 28.1.1 -> 30.5.2
+- babel-jest: 28.1.1 -> 30.5.2
+- multiple dependencies
+- docker-compose.example.yml
+### Changed
+The following packages have been updated:
 - jest: 28.1.1 -> 30.5.2
 - babel-jest: 28.1.1 -> 30.5.2
 - multiple dependencies
