@@ -13,7 +13,6 @@ The following packages have been updated:
 - jest: 28.1.1 -> 30.5.2
 - babel-jest: 28.1.1 -> 30.5.2
 - multiple dependencies
-- docker-compose.example.yml
 ### Changed
 The following packages have been updated:
 - jest: 28.1.1 -> 30.5.2
@@ -21,6 +20,7 @@ The following packages have been updated:
 - multiple dependencies
 ### Deprecated
 ### Removed
+- Cesium and all it's dependencies
 ### Fixed
 
 ## 1.4.0
