@@ -74,7 +74,11 @@
     "util": "^0.12.5"
   },
   "alias": {
+    "cesium": false,
     "olcs/lib/olcs/util.js": "./node_modules/olcs/lib/olcs/util.js",
     "zstddec/stream": "zstddec/dist/zstddec-stream.modern.js"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.10"
   }
 }
