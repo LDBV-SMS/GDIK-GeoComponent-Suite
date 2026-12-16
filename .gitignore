@@ -6,6 +6,5 @@ dist
 .parcel-cache
 coverage
 
-.npmrc
 .npm
 docker-compose.yml

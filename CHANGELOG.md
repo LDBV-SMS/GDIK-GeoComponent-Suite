@@ -5,13 +5,29 @@ The [Semantic Versioning](https://semver.org/spec/v2.0.0.html) is used.
 
 ## Unreleased - in development
 ### Added
-- docker-compose.example.yml
 ### Changed
-- CHANGELOG.md
-- node modules updated
+### Changed
 ### Deprecated
 ### Removed
 ### Fixed
+
+## 1.5.0
+### Added
+- support `minResolution`/`maxResolution` for WFS layer
+- docker-compose.example.yml
+### Changed
+The following packages have been updated:
+- i18next: 23.2.11 -> 27.2.13
+- jest: 28.1.1 -> 30.5.2
+- babel-jest: 28.1.1 -> 30.5.2
+- multiple dependencies
+### Changed
+The following packages have been updated:
+- jest: 28.1.1 -> 30.5.2
+- babel-jest: 28.1.1 -> 30.5.2
+- multiple dependencies
+### Removed
+- Cesium and all it's dependencies
 
 ## 1.4.0
 ### Added
